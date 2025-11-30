@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Parash – Young Investor</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        background: #0d0d0d;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    /* Fade-in animation */
+    .fade {
+        opacity: 0;
+        animation: fadeIn 1.3s ease-out forwards;
+    }
+    @keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(25px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating animation */
+    .float {
+        animation: floating 4s ease-in-out infinite;
+    }
+    @keyframes floating {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+        100% { transform: translateY(0); }
+    }
+
+    header {
+        text-align: center;
+        padding: 50px 20px;
+        background: linear-gradient(135deg, #5c2eff, #2ea8ff);
+        border-bottom-left-radius: 40px;
+        border-bottom-right-radius: 40px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+        animation: slideDown 1.2s ease-out forwards;
+    }
+
+    @keyframes slideDown {
+        0% { opacity: 0; transform: translateY(-40px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+        font-size: 38px;
+        font-weight: 700;
+    }
+
+    header p {
+        font-size: 17px;
+        opacity: 0.9;
+        margin-top: 8px;
+    }
+
+    .container {
+        padding: 30px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .card {
+        background: #151515;
+        padding: 22px;
+        margin-bottom: 25px;
+        border-radius: 16px;
+        box-shadow: 0 0 18px rgba(255,255,255,0.05);
+        transition: 0.35s;
+        animation: fadeIn 1.3s ease-out forwards;
+    }
+
+    .card:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 25px rgba(0,150,255,0.4),
+                    0 0 40px rgba(0,150,255,0.2);
+    }
+
+    h2 {
+        color: #5c9bff;
+        margin-bottom: 12px;
+        font-size: 26px;
+    }
+
+    /* PHOTO */
+    .photo-box {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .photo-box img {
+        width: 190px;
+        height: 190px;
+        object-fit: cover;
+        border-radius: 20px;
+        box-shadow: 0 0 25px rgba(0,150,255,0.35);
+        transition: 0.3s;
+    }
+
+    .photo-box img:hover {
+        transform: scale(1.07);
+        box-shadow: 0 0 35px rgba(50,180,255,0.6);
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        opacity: 0.6;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+
+    /* Social link styling */
+    .social a {
+        color: #5c9bff;
+        font-weight: bold;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .social a:hover {
+        color: #9cc4ff;
+        text-shadow: 0 0 12px rgba(100,150,255,0.7);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Parash Shrestha</h1>
+    <p>Young Investor • Chess Player • Guitarist</p>
+</header>
+
+<div class="container fade">
+
+<div class="photo-box float">
+    <img src="myphoto.jpg" alt="Parash Shrestha Photo">
+</div>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I’m <strong>Parash Shrestha</strong>, a young and passionate investor from Nepal with a strong focus on long-term wealth building. 
+            I began exploring the stock market at an early age, studying market psychology, trends, and sustainable investing strategies instead of short-term speculation.
+        </p>
+        <p>
+            My investing philosophy is shaped by discipline, analytical thinking, and patience. I believe in informed decisions, steady growth, and continuous learning.
+            Outside the world of finance, I enjoy activities that strengthen both the mind and creativity. <strong>Chess</strong> improves my strategic thinking,
+            while <strong>guitar</strong> helps me stay expressive and balanced.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>Stock market fundamentals & analytical thinking</li>
+            <li>Long-term investment planning & risk management</li>
+            <li>Strategic reasoning and pattern recognition through chess</li>
+            <li>Guitar rhythm, creativity, and musical expression</li>
+            <li>Consistency, discipline, and a growth-focused mindset</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Mini Achievements</h2>
+        <ul>
+            <li>Started investing and studying markets at age 14</li>
+            <li>Made <strong>Rs. 5,000 profit</strong> in the first <strong>two months</strong> of investing</li>
+            <li>Improved strategic thinking through chess training</li>
+            <li>Enhanced creativity through regular guitar practice</li>
+            <li>Developed a strong long-term vision for financial growth</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Future Goals</h2>
+        <ul>
+            <li>Expand my investment portfolio with disciplined long-term strategies</li>
+            <li>Study advanced financial analysis and market psychology</li>
+            <li>Start a YouTube or blog to share investing knowledge with young learners</li>
+            <li>Improve chess rating through consistent training and competitions</li>
+            <li>Develop my own personal brand in finance & self-improvement</li>
+            <li>Create multiple income streams by age 20</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p class="social">
+            Instagram: <a href="https://instagram.com/parashshrestha911" target="_blank">@parashshrestha911</a><br>
+            Phone: <strong>+977 9817894051</strong>
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Parash — All Rights Reserved
+</footer>
+
+</body>
+</html>
